@@ -1,0 +1,10 @@
+{
+  "[project]/src/components/MapComponent.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/MapComponent.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_c954d7b9._.js",
+      "static/chunks/src_components_MapComponent_tsx_bff32870._.js",
+      "static/chunks/src_components_MapComponent_tsx_36f268a4._.js"
+    ]
+  }
+}

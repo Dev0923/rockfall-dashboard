@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/alerts/page": "/alerts",
+  "/dashboard/page": "/dashboard",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/reports/page": "/reports",
+  "/simulator/page": "/simulator",
+  "/site/[id]/page": "/site/[id]"
+}
